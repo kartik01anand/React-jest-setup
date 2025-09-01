@@ -1,4 +1,4 @@
-# Simple boilerplate with React, Webpack, Jest and Sass support
+# Project with React, Webpack, Jest and Sass support
 
 This is a very basic boilerplate with support for:
 
